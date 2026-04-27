@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/lm-sensors/lm-sensors/releases"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "lm-sensors",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lm-sensors"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.6.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "55650c88492beb864625fc69c0d63b0513732b8b3e8abdb5dc3a7d8c5a927b19"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3686b6c18a3572dc24e1260bb368f1a18595f3223202f60f44b654648e1cf0cb"
+        }
+      ],
+      "purl": "pkg:rpm/lm-sensors@3.6.0-1",
+      "type": "library",
+      "version": "3.6.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0591f9fa0339f0d15e75326d0365871c2d4e2ed8aa1ff759b3a55d3734b7d197"
+        }
+      ],
+      "name": "lm-sensors-3-6-0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/lm-sensors/lm-sensors/archive/V3-6-0/lm-sensors-3-6-0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lm-sensors-3-6-0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/lm-sensors/lm-sensors/releases"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "lm-sensors",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lm-sensors"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.6.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "55650c88492beb864625fc69c0d63b0513732b8b3e8abdb5dc3a7d8c5a927b19"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3686b6c18a3572dc24e1260bb368f1a18595f3223202f60f44b654648e1cf0cb"
+        }
+      ],
+      "purl": "pkg:rpm/lm-sensors@3.6.0-1",
+      "type": "library",
+      "version": "3.6.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,111 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:lm-sensors:lm-sensors:*:*:*:*:*:*:*:*",
+      "reason": "github lm-sensors/lm-sensors"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "bison",
+      "flex",
+      "gcc",
+      "glibc-devel",
+      "libgcc-devel",
+      "make",
+      "which"
+    ],
+    "Provides": [
+      "lm_sensors",
+      "lm_sensors-devel = 3.6.0-1"
+    ],
+    "Requires": [
+      "linux >= 4.19.52-2",
+      "lm-sensors = 3.6.0-1",
+      "perl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/lm-sensors@3.6.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "3686b6c18a3572dc24e1260bb368f1a18595f3223202f60f44b654648e1cf0cb",
+  "metadata_format": 2,
+  "package_dir": "lm-sensors",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/lm-sensors.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "lm-sensors-3-6-0.tar.gz",
+        "gost12": "a800198b72551f491bc34c3e391a92de74287ebacb64591fa47e423ee1e133d3",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "lm-sensors-3-6-0.tar.gz",
+        "remote_url": "https://github.com/lm-sensors/lm-sensors/archive/V3-6-0/lm-sensors-3-6-0.tar.gz",
+        "sha256": "0591f9fa0339f0d15e75326d0365871c2d4e2ed8aa1ff759b3a55d3734b7d197",
+        "size": 273209,
+        "token": "https://github.com/lm-sensors/lm-sensors/archive/V3-6-0/lm-sensors-3-6-0.tar.gz",
+        "wanted": "lm-sensors-3-6-0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.6.0-1",
+    "gost12": "9aaeb2f8589ca174518c5d85dced1d1e495533097847fa8b44915a035e76eedb",
+    "license": "GPL-2.0-only",
+    "name_tag": "lm-sensors",
+    "preprocessed_sha256": "e08f1942e95fa7be4fcf99865366bf0adfb4b9e736701f8abfb9a313703374a4",
+    "release": "1",
+    "sha256": "55650c88492beb864625fc69c0d63b0513732b8b3e8abdb5dc3a7d8c5a927b19",
+    "summary": "Hardware monitoring tools for temperatures, voltages, and fan speeds",
+    "url": "https://github.com/lm-sensors/lm-sensors/releases",
+    "version": "3.6.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "lm-sensors/lm-sensors"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

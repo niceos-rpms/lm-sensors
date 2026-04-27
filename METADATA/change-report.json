@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "lm-sensors",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.6.0-1",
+        "old": "3.6.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "lm-sensors",
+        "old": "lm-sensors"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.6.0",
+        "old": "3.6.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "lm-sensors-3-6-0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "55650c88492beb864625fc69c0d63b0513732b8b3e8abdb5dc3a7d8c5a927b19",
+      "exists_in_core": true,
+      "new_sha256": "55650c88492beb864625fc69c0d63b0513732b8b3e8abdb5dc3a7d8c5a927b19",
+      "old_lock_sha256": "55650c88492beb864625fc69c0d63b0513732b8b3e8abdb5dc3a7d8c5a927b19"
+    },
+    "spec_file": "lm-sensors.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "lm-sensors",
+  "run_id": "20260427T175349Z"
+}
